@@ -1,0 +1,47 @@
+#public-report-navigation {
+  max-width: 1090px;
+  margin: 0 auto 6px;
+  padding: 0 12px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  box-sizing: border-box;
+}
+#public-report-navigation [hidden] { display: none; }
+#public-report-navigation a {
+  display: inline-block;
+  color: #164d6b;
+  font-size: 14px;
+  font-weight: 650;
+  padding: 5px 9px;
+  border: 1px solid #cbdbe5;
+  background: #fff;
+  border-radius: 8px;
+  text-decoration: none;
+}
+#public-report-navigation select { font: inherit; font-size: 14px; }
+#public-report-navigation [data-status] { color: #295e59; font-size: 13px; }
+body:has(#public-report-navigation) header #dates { display: none; }
+.market-report-archive {
+  margin: 0;
+  background: #f3f6fa;
+  color: #192f46;
+  font: 16px / 1.65 "Pretendard", "Noto Sans KR", sans-serif;
+}
+.market-report-archive main { max-width: 720px; padding: 24px 16px; margin: auto; }
+.market-report-archive h1 { font-size: clamp(24px, 4vw, 34px); margin: 0 0 6px; }
+.market-report-archive p { color: #52677b; margin: 0 0 20px; }
+.market-report-archive ul { padding: 0; list-style: none; }
+.market-report-archive li + li { margin-top: 8px; }
+.market-report-archive a {
+  display: block;
+  color: #164d6b;
+  background: #fff;
+  border: 1px solid #dce5ec;
+  padding: 13px 16px;
+  border-radius: 10px;
+  text-decoration: none;
+}
+.market-report-archive time { color: #14655f; font-weight: 700; margin-right: 8px; }
+@media print { #public-report-navigation { display: none; } }
